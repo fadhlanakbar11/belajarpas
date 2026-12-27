@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5446c8">
+  <meta name="description" content="Temukan cara belajar yang cocok denganmu lewat kuis BelajarPas yang singkat dan gratis.">
+  <title>BelajarPas - Temukan Gaya Belajarmu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#beranda" aria-label="BelajarPas ke beranda">
+      <span class="brand-mark">B</span>
+      <span>Belajar<span>Pas</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#manfaat">Manfaat</a>
+      <a href="#gaya">Gaya belajar</a>
+      <a href="#cara-kerja">Cara kerja</a>
+      <button class="nav-cta" type="button" data-start>Mulai kuis <span aria-hidden="true">→</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Kuis gaya belajar gratis</p>
+        <h1>Bukan kurang pintar.<br><span>Mungkin beda cara belajar.</span></h1>
+        <p class="hero-description">Kenali cara kamu paling nyaman menyerap informasi, lalu bawa pulang tips yang bisa langsung dicoba.</p>
+        <button class="primary-button" type="button" data-start>Mulai Kuis <span aria-hidden="true">→</span></button>
+        <p class="hero-note"><span>✓</span> Gratis <span class="note-divider"></span><span>✓</span> 8 pertanyaan <span class="note-divider"></span> ±2 menit</p>
+      </div>
+      <div class="hero-visual">
+        <img
+          class="hero-photo"
+          src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1400&q=85"
+          alt="Mahasiswa sedang fokus belajar dan menulis catatan"
+          fetchpriority="high">
+        <div class="photo-shade"></div>
+        <div class="photo-caption"><span class="caption-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg></span><span>Temukan ritme belajarmu</span></div>
+        <div class="photo-card">
+          <div class="photo-card-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16.5-.8 4.3 4.3-.8L19 8.5 15.5 5 4 16.5Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/><path d="m13.8 6.7 3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"/></svg></div>
+          <div><strong>Belajar dengan caramu</strong><small>Mulai dari mengenal diri</small></div>
+          <span class="photo-card-check">✓</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Ringkasan kuis">
+      <div><strong>8</strong><span>pertanyaan singkat</span></div>
+      <div><strong>3</strong><span>gaya belajar untuk dikenali</span></div>
+      <div><strong>0</strong><span>biaya, login, atau tekanan</span></div>
+    </section>
+
+    <section class="info-section section-shell" id="manfaat">
+      <div class="section-heading">
+        <p class="section-label">Kenapa perlu tahu?</p>
+        <h2>Belajar bukan soal <span>lebih lama.</span><br>Tapi lebih cocok.</h2>
+        <p>Setiap orang punya kebiasaan yang berbeda saat menerima dan mengolah informasi. Kenali kecenderunganmu untuk mulai mencoba strategi belajar yang terasa pas.</p>
+      </div>
+      <div class="benefit-grid">
+        <article><div class="benefit-icon icon-lilac"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div><span class="card-kicker">01 / KENALI</span><h3>Pahami kebiasaanmu</h3><p>Lihat cara yang biasanya membuatmu lebih mudah menangkap materi.</p></article>
+        <article><div class="benefit-icon icon-peach"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3m-15.4-6.4 2.1 2.1m10.6 10.6 2.1 2.1m0-14.8-2.1 2.1M7.4 16.6l-2.1 2.1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><span class="card-kicker">02 / COBA</span><h3>Dapat ide yang praktis</h3><p>Bawa pulang tips sederhana untuk dicoba saat belajar berikutnya.</p></article>
+        <article><div class="benefit-icon icon-mint"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m14.8 9.2-2 4.1-4.1 2 2-4.1 4.1-2Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg></div><span class="card-kicker">03 / SESUAIKAN</span><h3>Temukan ritmemu</h3><p>Gunakan hasil sebagai titik awal, lalu sesuaikan dengan kebutuhanmu.</p></article>
+      </div>
+    </section>
+
+    <section class="styles-section" id="gaya">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="section-label">Tiga kemungkinan</p>
+          <h2>Ada banyak cara untuk <span>memahami.</span></h2>
+          <p>Kuis ini melihat kecenderunganmu terhadap tiga cara belajar yang umum. Hasilnya bukan label tetap—kamu bisa punya kombinasi dari semuanya.</p>
+        </div>
+        <div class="style-grid">
+          <article class="style-card visual-style"><div class="style-card-top"><span class="style-symbol"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 20h10M12 17v3M7 8h4m-4 3h7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"/></svg></span><span class="style-number">01</span></div><h3>Visual</h3><p>Terbantu dengan diagram, warna, peta pikiran, dan contoh yang bisa dilihat.</p><span class="style-tag">Lihat &amp; bayangkan</span></article>
+          <article class="style-card audio-style"><div class="style-card-top"><span class="style-symbol"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1M4 13h3v6H6a2 2 0 0 1-2-2v-4Zm16 0h-3v6h1a2 2 0 0 0 2-2v-4Zm-9 8h2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg></span><span class="style-number">02</span></div><h3>Auditori</h3><p>Terbantu dengan penjelasan lisan, obrolan, pengulangan, dan suara.</p><span class="style-tag">Dengar &amp; diskusikan</span></article>
+          <article class="style-card move-style"><div class="style-card-top"><span class="style-symbol"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v5m0 0 2-2m-2 2-2-2M5 10l3 2-3 2m14-4-3 2 3 2M8 20l4-3 4 3M5 17l3-1 1-3m10 4-3-1-1-3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg></span><span class="style-number">03</span></div><h3>Kinestetik</h3><p>Terbantu dengan praktik langsung, gerakan, eksperimen, dan mencoba.</p><span class="style-tag">Coba &amp; praktikkan</span></article>
+        </div>
+        <p class="learning-note"><span>Catatan penting</span> Kuis ini refleksi ringan untuk mengenali preferensi, bukan diagnosis atau penilaian kemampuan. Strategi belajar bisa berubah sesuai materi dan situasi.</p>
+      </div>
+    </section>
+
+    <section class="steps-section section-shell" id="cara-kerja">
+      <div class="section-heading">
+        <p class="section-label">Gampang, kok</p>
+        <h2>Dari penasaran jadi <span>punya ide.</span></h2>
+      </div>
+      <div class="steps">
+        <article><div class="step-count">01</div><h3>Kenalan sebentar</h3><p>Masukkan nama dan email demo sebelum mulai kuis.</p></article>
+        <article><div class="step-count">02</div><h3>Jawab apa adanya</h3><p>Pilih respons yang paling terasa seperti dirimu dari 8 pertanyaan.</p></article>
+        <article><div class="step-count">03</div><h3>Lihat hasil &amp; tips</h3><p>Temukan kecenderunganmu dan beberapa ide belajar untuk dicoba.</p></article>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="faq-layout section-shell">
+        <div class="section-heading">
+          <p class="section-label">Masih penasaran?</p>
+          <h2>Pertanyaan yang sering muncul.</h2>
+        </div>
+        <div class="faq-list">
+          <details><summary>Apakah kuis ini menentukan kemampuan belajarku?</summary><p>Tidak. Ini kuis refleksi singkat untuk membantu mengenali preferensi. Hasil bukan diagnosis, tes psikologi, atau ukuran kecerdasan.</p></details>
+          <details><summary>Berapa lama waktu yang dibutuhkan?</summary><p>Sekitar dua menit untuk menjawab delapan pertanyaan dan membaca hasilnya.</p></details>
+          <details><summary>Kenapa diminta nama dan email?</summary><p>Untuk demo ini, nama, email, dan hasil kuis disimpan di database Railway milik deployment. Gunakan data dummy bila hanya ingin mencoba; jangan masukkan informasi sensitif.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div>
+        <p class="section-label">Mulai dari satu langkah kecil</p>
+        <h2>Siap menemukan cara belajarmu?</h2>
+        <p>Delapan pertanyaan. Dua menit. Ide baru untuk sesi belajarmu berikutnya.</p>
+        <button class="primary-button light-button" type="button" data-start>Mulai Kuis Gratis <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="cta-orbit" aria-hidden="true">
+        <span><svg class="icon-svg" viewBox="0 0 24 24"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"/><circle cx="12" cy="12" r="2.7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+        <span><svg class="icon-svg" viewBox="0 0 24 24"><path d="M4 13v-1a8 8 0 0 1 16 0v1M4 13h3v6H6a2 2 0 0 1-2-2v-4Zm16 0h-3v6h1a2 2 0 0 0 2-2v-4Zm-9 8h2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg></span>
+        <span><svg class="icon-svg" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8 21 2-6-3-3 2-3 3 2 3-2 2 3-3 3 2 6m-7-6h6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#beranda"><span class="brand-mark">B</span><span>Belajar<span>Pas</span></span></a>
+    <p>Proyek demo fiktif untuk eksplorasi cara belajar.</p>
+    <a class="photo-credit" href="https://unsplash.com/" target="_blank" rel="noreferrer">Foto hero dari Unsplash</a>
+  </footer>
+
+  <section class="quiz-section" id="kuis" hidden aria-live="polite">
+    <div class="quiz-card">
+      <button class="close-button" type="button" id="closeQuiz" aria-label="Tutup kuis">×</button>
+      <form id="identityForm" class="quiz-screen active">
+        <p class="section-label">Mulai dari sini</p>
+        <h2>Sebelum melihat hasil</h2>
+        <p class="screen-description">Gunakan data dummy jika kamu hanya ingin mencoba. Identitas dan hasil akan disimpan di database demo.</p>
+        <div class="form-grid">
+          <label>Nama
+            <input id="name" name="name" type="text" placeholder="Contoh: Budi" maxlength="100" autocomplete="name" required>
+          </label>
+          <label>Email
+            <input id="email" name="email" type="email" placeholder="nama@email.com" maxlength="254" autocomplete="email" required>
+          </label>
+        </div>
+        <label class="consent-row"><input id="dataConsent" type="checkbox" required><span>Saya paham data demo ini disimpan di database untuk keperluan aplikasi ini.</span></label>
+        <button class="primary-button full-button" type="submit">Lanjut ke Kuis <span aria-hidden="true">→</span></button>
+      </form>
+
+      <div id="questionScreen" class="quiz-screen">
+        <div class="progress-row">
+          <p id="questionCount">Pertanyaan 1 dari 8</p>
+          <div class="progress-track"><div id="progressBar"></div></div>
+        </div>
+        <h2 id="questionText"></h2>
+        <div id="answers" class="answer-list"></div>
+        <button class="secondary-button" id="backQuestion" type="button">← Kembali</button>
+      </div>
+
+      <div id="resultScreen" class="quiz-screen">
+        <p class="section-label">Hasil gaya belajarmu</p>
+        <div class="result-icon" id="resultIcon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"/><circle cx="12" cy="12" r="2.7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h2 id="resultTitle"></h2>
+        <p id="resultDescription" class="result-description"></p>
+        <div class="tips-box">
+          <h3>Tips untukmu</h3>
+          <ul id="resultTips"></ul>
+        </div>
+        <p class="save-status" id="saveStatus" role="status"></p>
+        <p class="result-disclaimer">Hasil ini adalah refleksi ringan, bukan penilaian ilmiah. Kamu mungkin nyaman dengan lebih dari satu cara belajar.</p>
+        <button class="primary-button full-button" id="restartQuiz" type="button">Coba Lagi</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
